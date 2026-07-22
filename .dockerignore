@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+node_modules/
+frontend/dist/
+frontend/node_modules/
+data/*.csv
+*.db
+*.sqlite3
+ml/artifacts/*.joblib
+ml/artifacts/*.json
+.git/
+.env
