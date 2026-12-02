@@ -1,5 +1,7 @@
 # Fraud Detection System
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 A full-stack system that looks at credit-card transactions **as they happen** and decides, in real time, how likely each one is to be **fraud**. It gives every transaction a risk score from 0% to 100%, explains *why* it made that decision, saves everything to a database, and shows it all on a live dashboard.
 
 Think of it as a digital fraud analyst that never sleeps: a card transaction comes in, the system studies it in a fraction of a second, and either says "this looks normal" or "this looks suspicious — flag it."
